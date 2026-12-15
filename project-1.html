@@ -1,78 +1,61 @@
-<!-- CHANGED: Entirely new file created to hold the detailed game info -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game Title 1 | Dario</title>
+  <meta name="description" content="Dungeons and Gungeons: a Unity multiplayer dungeon roguelike with procedural mine generation.">
+  <title>Dungeons and Gungeons | Dario</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <header>
-    <a href="index.html" class="logo" title="Home">
-      <div class="logo-icon-fallback">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="6" width="20" height="12" rx="2"/>
-          <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/>
-        </svg>
-      </div>
-    </a>
-
-    <nav>
+<body class="page-body" data-active-chapter="2">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zenuga — home"><span class="brand-mark" aria-hidden="true">Z</span><span class="brand-copy"><strong>ZENUGA</strong><small>INDIE GAME DEV</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <!-- We keep portfolio highlighted because this is a sub-page of the portfolio -->
-      <a href="portfolio.html" class="active-portfolio">Portfolio</a>
+      <a class="is-current" href="portfolio.html" aria-current="page">Projects</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-
-  <div class="container">
-    <div style="margin-bottom: 20px;">
-      <a href="portfolio.html" style="color: var(--unity-green); text-decoration: none;">&larr; Back to Portfolio</a>
+  <main class="page-shell project-detail" id="main-content">
+    <a class="page-back" href="portfolio.html">← Back to projects</a>
+    <div class="page-heading" style="margin-top: 1.4rem;">
+      <div><p class="eyebrow">SPECIAL 01 · FEATURED BUILD</p><h1>Dungeons and<br><span>Gungeons</span></h1></div>
+      <a class="page-back" href="index.html#chapter-2">← Back to the chapters</a>
     </div>
-
-    <div class="card">
-      <h1 style="color: #fff; margin-top: 0; border-bottom: 2px solid var(--unity-green); padding-bottom: 10px;">[Dungeons and guneons]</h1>
-      
-      <p><em>The player is presented with a dungeon roguelike game where the map and dungeon enemies randomly generate.</em></p>
-      
-      <p><strong>Role:</strong> programmer</p>
-      <p><strong>Key Features:</strong> the generation of the mine, multiplayer and multi use enemy ai</p>
-<p><strong>Sub Features:</strong> UI and particle systems</p>
-
-            <h3>Technical Highlight (the random mine generation)</h3>
-      <p>I mostly used ai (gemini to be specific) to write my code.</p>
-      <pre><code>
-// 1. Reserve Areas
+    <p class="project-lede">A multiplayer dungeon roguelike where the mine and its enemies are generated at runtime. I worked on programming across procedural mine generation, multiplayer, reusable enemy AI, UI, and particle systems.</p>
+    <div class="project-meta">
+      <div><span>ROLE</span><strong>Programmer</strong></div>
+      <div><span>BUILT WITH</span><strong>Unity · C# · Netcode</strong></div>
+      <div><span>FOCUS</span><strong>Procedural generation · Enemy AI</strong></div>
+    </div>
+    <img class="project-shot" src="Images/startscreen.png" alt="Dungeons and Gungeons title screen">
+    <h2>Procedural mine generation</h2>
+    <p>The generator reserves spaces for the player spawn, dungeons, and shop before marking the grid and placing structures. When the game is listening for network play, a seeded random source helps clients calculate matching layouts locally. Placement attempts are capped to avoid an endless search when space is limited.</p>
+    <pre><code>// Reserve the player start before placing other structures.
 RectInt spawnRect = ReservePlayerSpawnArea();
 List&lt;RectInt&gt; occupiedRects = new List&lt;RectInt&gt; { spawnRect };
 
 for (int i = 0; i &lt; DungeonCount; i++)
 {
-    RectInt dungeonRect = GetRandomNonOverlappingRect(DungeonSize.x, DungeonSize.y, occupiedRects);
+    RectInt dungeonRect = GetRandomNonOverlappingRect(
+        DungeonSize.x, DungeonSize.y, occupiedRects);
     occupiedRects.Add(dungeonRect);
     MarkGridArea(dungeonRect, 1);
+
     if (dungeonPrefab != null)
     {
-        Vector3 spawnPosition = GetSpawnPosition(dungeonRect, dungeonSpawnOffset);
-        GameObject dungeon = Instantiate(dungeonPrefab, spawnPosition, Quaternion.identity);
+        Vector3 spawnPosition = GetSpawnPosition(
+            dungeonRect, dungeonSpawnOffset);
+        GameObject dungeon = Instantiate(
+            dungeonPrefab, spawnPosition, Quaternion.identity);
         _generatedStructures.Add(dungeon);
         NetworkSpawnUtility.SpawnIfNetworked(dungeon);
     }
 }
 
-RectInt shopRect = GetRandomNonOverlappingRect(ShopSize.x, ShopSize.y, occupiedRects);
-occupiedRects.Add(shopRect);
-MarkGridArea(shopRect, 2);
-if (shopPrefab != null)
-{
-    Vector3 spawnPosition = GetSpawnPosition(shopRect, dungeonSpawnOffset);
-    _generatedStructures.Add(Instantiate(shopPrefab, spawnPosition, Quaternion.identity));
-}
-
-
-private RectInt GetRandomNonOverlappingRect(int width, int height, List&lt;RectInt&gt; existingRects)
+private RectInt GetRandomNonOverlappingRect(
+    int width, int height, List&lt;RectInt&gt; existingRects)
 {
     for (int i = 0; i &lt; 500; i++)
     {
@@ -82,48 +65,50 @@ private RectInt GetRandomNonOverlappingRect(int width, int height, List&lt;RectI
         int z = networkLayoutRandom != null
             ? networkLayoutRandom.Next(0, gridLength - height)
             : Random.Range(0, gridLength - height);
+
         RectInt candidate = new RectInt(x, z, width, height);
         bool overlaps = false;
-        foreach (RectInt existing in existingRects) 
+        foreach (RectInt existing in existingRects)
         {
-            if (candidate.Overlaps(existing)) { overlaps = true; break; }
+            if (candidate.Overlaps(existing))
+            {
+                overlaps = true;
+                break;
+            }
         }
+
         if (!overlaps) return candidate;
     }
-    return new RectInt(0, 0, width, height);
-}
-</code></pre>
 
-      <strong style="color: var(--unity-green); display: block; margin-top: 15px;">Prompt I used to create this part of the script:</strong>
-      <div class="prompt-box" style="background-color: #1e1e1e; border-left: 4px solid var(--unity-green); padding: 12px 15px; margin-top: 8px; border-radius: 4px; color: #d4d4d4; font-family: monospace; white-space: pre-wrap;">
-I am building a C# / Unity procedural grid mine generation system using Unity Netcode for GameObjects.
+    return new RectInt(0, 0, width, height);
+}</code></pre>
+    <h2>A note on AI-assisted code</h2>
+    <p>I used Gemini to help write parts of this procedural generation code. I reviewed and integrated the generated code into the project. I want to be upfront about where AI helped and what I contributed.</p>
+    <details class="debug-details">
+      <summary>Show the prompt I used</summary>
+      <div class="debug-content">
+        <div class="prompt-box">I am building a C# / Unity procedural grid mine generation system using Unity Netcode for GameObjects.
 
 I need an algorithm that places non-overlapping rectangular room prefabs (Dungeons and Shops) onto a 2D grid matrix byte array (_gridMap).
 
 Requirements:
-1. It must check against an existing List&lt;RectInt&gt; of reserved spaces (like player spawn, dungeons, and shops) to prevent overlapping using RectInt.Overlaps.
-​2. It must use a seeded System.Random (networkLayoutRandom) when Netcode is listening so all clients calculate identical positions locally.
-3. Include an iteration limit (500 attempts) and a safe fallback to prevent infinite loops if the map runs out of space.
+1. Check against an existing List&lt;RectInt&gt; of reserved spaces (like player spawn, dungeons, and shops) to prevent overlapping using RectInt.Overlaps.
+2. Use a seeded System.Random (networkLayoutRandom) when Netcode is listening so all clients calculate identical positions locally.
+3. Include an iteration limit (500 attempts) and a safe fallback to prevent infinite loops if the map runs out of space.</div>
       </div>
-
-      <div style="margin-top: 30px;">
-        <a href="https://zenuga.itch.io/dungeons-and-gungeons" class="btn" target="_blank">Play on Itch.io</a>
-        <a href="https://github.com/zenuga/dungeon-and-gungeons" class="btn" target="_blank">View Source Code</a>
-      </div>
-
-      <!-- CHANGED: Added Future Improvements section -->
-      <div class="future-improvements" style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #333;">
-        <h3 style="color: var(--unity-green); margin-top: 0;">Future Improvements</h3>
-        <ul>
-          <li>Make an earlier build to test multiplayer out of editor.</li>
-          <li>Test UI scaling on other graphic settings.</li>
-          <li>Improve mine generation lag.</li>
-        </ul>
-      </div>
-      <!-- END CHANGE -->
-
+    </details>
+    <div class="project-actions">
+      <a class="button button--primary" href="https://zenuga.itch.io/dungeons-and-gungeons" target="_blank" rel="noopener noreferrer">Play on Itch.io <span aria-hidden="true">↗</span></a>
+      <a class="button" href="https://github.com/zenuga/dungeon-and-gungeons" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
-
+    <section class="future-improvements">
+      <h2>Still on the list</h2>
+      <ul>
+        <li>Make an earlier build to test multiplayer outside the editor.</li>
+        <li>Test UI scaling with other graphics settings.</li>
+        <li>Improve mine generation performance.</li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>

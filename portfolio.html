@@ -3,67 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | Dario</title>
+  <meta name="description" content="A look at Dario's Unity game development projects.">
+  <title>Projects | Dario</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <header>
-    <a href="index.html" class="logo" title="Home">
-      <div class="logo-icon-fallback">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="6" width="20" height="12" rx="2"/>
-          <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/>
-        </svg>
-      </div>
-    </a>
-
-    <nav>
+<body class="page-body" data-active-chapter="2">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zenuga — home"><span class="brand-mark" aria-hidden="true">Z</span><span class="brand-copy"><strong>ZENUGA</strong><small>INDIE GAME DEV</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="portfolio.html" class="active-portfolio">Portfolio</a>
+      <a class="is-current" href="portfolio.html" aria-current="page">Projects</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-
-  <div class="container">
-    <h1 style="color: #be7474; margin-bottom: 25px;">My Projects</h1>
-
-    <!-- CHANGED: Replaced the large detailed card with a responsive Grid Container -->
-    <div class="project-grid">
-
-      <!-- CHANGED: Project Block 1 (Links to new project-1.html) -->
-      <div class="project-block">
-        <a href="project-1.html">
-          <h3>dungeons and gungeons</h3>
-          <div class="image-container">
-            <!-- Replace this text with an <img> tag later: <img src="thumb1.jpg" alt="Game 1"> -->
-            <img src="Images/startscreen.png" alt="startscreen">
-          </div>
-        </a>
-      </div>
-
-      <!-- CHANGED: Project Block 2 (Example of how it stacks) -->
-      <div class="project-block">
-        <a href="#">
-          <h3>to be made</h3>
-          <div class="image-container">
-            Image
-          </div>
-        </a>
-      </div>
-
-      <!-- CHANGED: Project Block 3 (Example of how it stacks) -->
-      <div class="project-block">
-        <a href="#">
-          <h3>to be made</h3>
-          <div class="image-container">
-            Image
-          </div>
-        </a>
-      </div>
-
+  <main class="page-shell" id="main-content">
+    <div class="page-heading">
+      <div><p class="eyebrow">CH.02 · THE MIDNIGHT MENU</p><h1>Small shelf.<br><span>Real builds.</span></h1><p>A collection of the games I’ve worked on, starting with my current featured project.</p></div>
+      <a class="page-back" href="index.html#chapter-2">← Back to the chapters</a>
     </div>
-  </div>
-
+    <div class="archive-grid">
+      <article class="archive-card">
+        <a href="project-1.html">
+          <span class="archive-card-image"><img src="Images/startscreen.png" alt="Dungeons and Gungeons title screen"></span>
+          <span class="archive-card-copy"><span><h2>Dungeons and Gungeons</h2><p>Multiplayer roguelike · Unity / C#</p></span><span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <aside class="archive-note">
+        <span>MORE WORLDS IN PROGRESS</span>
+        <p>I’m keeping this shelf for projects I can actually show. Check back as new builds are ready.</p>
+      </aside>
+    </div>
+  </main>
 </body>
 </html>
