@@ -24,26 +24,26 @@
 
   <main class="chapter-scroller" id="chapters">
     <section class="chapter chapter--room" id="chapter-1" data-chapter="1" aria-labelledby="hero-title">
-      <div class="room-scene" aria-hidden="true"><span class="shoji shoji--left"></span><span class="shoji shoji--right"></span><span class="sun-disc"></span></div>
+      <div class="room-scene" aria-hidden="true"><span class="shoji shoji--left"></span><span class="shoji shoji--right"></span><span class="sun-disc"></span><span class="light-particle light-particle--one"></span><span class="light-particle light-particle--two"></span><span class="light-particle light-particle--three"></span><span class="light-particle light-particle--four"></span><span class="light-particle light-particle--five"></span></div>
       <div class="chapter-inner hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> PLAYER ONE · THE NETHERLANDS</p>
-          <p class="chapter-kicker">CH.01 <span>THE WARM-UP</span></p>
-          <h1 id="hero-title">Hi, I’m Dario.<br><span>I make games</span><br>feel alive.</h1>
-          <p class="hero-lede">Unity game developer, gameplay programmer, and curious builder. I like making the worlds, systems, and enemies that give a game its personality.</p>
+          <p class="eyebrow"><span class="status-dot"></span> UNITY DEVELOPER · THE NETHERLANDS</p>
+          <p class="chapter-kicker">CH.01 <span>AT HOME</span></p>
+          <h1 id="hero-title">Hi, I’m Dario.<br><span>I work on gameplay,</span><br>AI &amp; level design.</h1>
+          <p class="hero-lede">I build gameplay systems in Unity and C#. I’m especially interested in enemy behavior and the way a level guides a player.</p>
           <div class="dialogue-box">
-            <span class="dialogue-label">A LITTLE ABOUT ME</span>
-            <p>I’m based in the Netherlands and especially enjoy working on enemy AI and level design. Away from the editor, I’m usually discovering a new game or figuring out how it works.</p>
+            <span class="dialogue-label">OUTSIDE THE EDITOR</span>
+            <p>I’m based in the Netherlands. Most of my free time goes to playing games and noticing how their mechanics and levels fit together.</p>
             <span class="dialogue-caret" aria-hidden="true">▼</span>
           </div>
           <div class="hero-actions">
-            <a class="button button--primary" href="#chapter-2">See what I’m making <span aria-hidden="true">↘</span></a>
-            <a class="text-link" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
+            <a class="button button--primary" href="#chapter-2">View the project <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="contact.html">Email me <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-footnote">UNITY 3D <span>·</span> C# <span>·</span> GAMEPLAY &amp; AI</p>
         </div>
         <div class="fox-stage" aria-label="A sleeping orange fox mascot on a cushion">
-          <span class="fox-stage-note">CURRENT MOOD: COMPILING...</span>
+          <span class="fox-stage-note">SLEEPING FOX</span>
           <svg class="fox-art" viewBox="0 0 420 340" role="img" aria-labelledby="fox-title fox-desc">
             <title id="fox-title">A sleepy little fox</title>
             <desc id="fox-desc">An orange fox snoozes on a soft round cushion beneath the evening sun.</desc>
@@ -66,39 +66,57 @@
             <path class="fox-z fox-z--small" d="M331 90h14l-11 11h14" fill="none" stroke="#fff1cd" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
             <path d="M89 220q-18-8-28-3m264 56q17-7 25 0" fill="none" stroke="#7f593b" stroke-linecap="round" stroke-width="4"/>
           </svg>
-          <span class="fox-stage-caption">Mochi says: take a break.</span>
+          <span class="fox-stage-caption">FOX / NAP</span>
         </div>
       </div>
-      <span class="edge-note">A PORTFOLIO IN FIVE LITTLE CHAPTERS</span>
+      <span class="edge-note">DARIO · UNITY / C#</span>
     </section>
 
     <section class="chapter chapter--stall" id="chapter-2" data-chapter="2" aria-labelledby="projects-title">
       <div class="chapter-inner">
-        <div class="section-heading">
-          <p class="chapter-kicker">CH.02 <span>THE MIDNIGHT MENU</span></p>
-          <p class="eyebrow">FRESH FROM THE BUILD</p>
-          <h2 id="projects-title">One project.<br><span>A lot of moving parts.</span></h2>
-          <p class="section-intro">The current special: a multiplayer dungeon crawler with a procedurally generated mine.</p>
+        <div class="section-heading section-heading--row menu-heading">
+          <div><p class="chapter-kicker">CH.02 <span>PROJECTS</span></p><p class="eyebrow">SELECT A PROJECT</p>
+            <h2 id="projects-title">Builds, tools<br><span>and experiments.</span></h2></div>
+          <p class="section-intro">One finished project, plus a couple of clearly marked idea slots.</p>
         </div>
         <div class="project-menu">
-          <button class="menu-card menu-card--featured" id="project-preview-button" type="button" aria-haspopup="dialog" aria-controls="project-preview-dialog">
-            <span class="menu-number">SPECIAL 01 <span>· FEATURED BUILD</span></span>
-            <span class="menu-image"><img src="Images/startscreen.png" alt="Dungeons and Gungeons title screen"><span class="image-stamp">PLAYABLE BUILD</span></span>
-            <span class="menu-card-copy"><span><strong>Dungeons and Gungeons</strong><small>Multiplayer roguelike · Unity / C#</small></span><span class="menu-arrow" aria-hidden="true">↗</span></span>
-          </button>
-          <div class="menu-story">
-            <span class="story-tag">ON THE MENU</span>
-            <h3>Rooms that don’t overlap.<br>Enemies that don’t sit still.</h3>
-            <p>I worked on the gameplay code for a dungeon roguelike where the mine and its enemies are generated at runtime. My contributions also include UI and particle effects.</p>
-            <div class="tag-row"><span>PROCEDURAL LEVELS</span><span>MULTIPLAYER</span><span>ENEMY AI</span></div>
-            <a class="button button--light" href="project-1.html">Take a closer look <span aria-hidden="true">→</span></a>
-            <details class="debug-details">
-              <summary><span class="debug-icon" aria-hidden="true">⌘</span> Under the hood: honest dev notes</summary>
-              <div class="debug-content">
-                <p><strong>My role:</strong> Programmer. I built and contributed to mine generation, multiplayer, reusable enemy AI, UI, and particle systems.</p>
-                <p><strong>AI-assisted work:</strong> I used Gemini to help write parts of the procedural generation code. I reviewed and integrated the generated code into the project; the detailed project page includes the prompt and a code excerpt.</p>
+          <div class="channel-menu" role="group" aria-label="Project menu">
+            <button class="channel-option" type="button" data-project="dungeons" aria-pressed="true">
+              <span class="channel-index">01 <i></i></span><span class="channel-copy"><strong>Dungeons and Gungeons</strong><small>Unity · C#</small></span><span class="channel-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="channel-option" type="button" data-project="weather" aria-pressed="false">
+              <span class="channel-index">02 <i></i></span><span class="channel-copy"><strong>VR weather study</strong><small>Idea slot · no build yet</small></span><span class="channel-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="channel-option" type="button" data-project="shaders" aria-pressed="false">
+              <span class="channel-index">03 <i></i></span><span class="channel-copy"><strong>Shader experiments</strong><small>Idea slot · no build yet</small></span><span class="channel-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="menu-display" id="menu-display" aria-live="polite">
+            <div class="project-preview-screen" id="project-preview-screen" data-scene="dungeons">
+              <img id="menu-preview-image" src="Images/startscreen.png" alt="Dungeons and Gungeons title screen">
+              <div class="preview-idea-art preview-idea-art--weather" aria-hidden="true"><span class="weather-orb"></span><span class="weather-ring"></span><span class="weather-grid"></span></div>
+              <div class="preview-idea-art preview-idea-art--shaders" aria-hidden="true"><span class="shader-node shader-node--one"></span><span class="shader-node shader-node--two"></span><span class="shader-node shader-node--three"></span><span class="shader-wire"></span></div>
+              <span class="preview-status" id="menu-preview-status">PLAYABLE BUILD</span>
+            </div>
+            <div class="menu-story">
+              <span class="story-tag" id="menu-project-type">FEATURED PROJECT</span>
+              <h3 id="menu-project-title">Dungeons and Gungeons</h3>
+              <p id="menu-project-description">A multiplayer dungeon roguelike with a procedurally generated mine. I worked on mine generation, multiplayer, enemy AI, UI, and particle systems.</p>
+              <div class="tag-row" id="menu-project-tags" aria-label="Project tags">
+                <span>PROCEDURAL LEVELS</span><span>MULTIPLAYER</span><span>ENEMY AI</span>
               </div>
-            </details>
+              <div class="menu-actions">
+                <a class="button button--light" id="menu-project-link" href="project-1.html">Project details <span aria-hidden="true">→</span></a>
+                <button class="button button--light menu-preview-button" id="project-preview-button" type="button" aria-haspopup="dialog" aria-controls="project-preview-dialog">Quick preview <span aria-hidden="true">↗</span></button>
+              </div>
+              <details class="debug-details" id="project-debug-details">
+                <summary><span class="debug-icon" aria-hidden="true">⌘</span> AI-assisted code notes</summary>
+                <div class="debug-content">
+                  <p><strong>My role:</strong> Programmer. I worked on mine generation, multiplayer, reusable enemy AI, UI, and particle systems.</p>
+                  <p><strong>AI-assisted work:</strong> I used Gemini to help write parts of the procedural generation code. I reviewed and integrated the generated code; the project page includes the prompt and a code excerpt.</p>
+                </div>
+              </details>
+            </div>
           </div>
         </div>
         <dialog class="project-dialog" id="project-preview-dialog" aria-labelledby="project-dialog-title">
@@ -122,61 +140,74 @@
     <section class="chapter chapter--workbench" id="chapter-3" data-chapter="3" aria-labelledby="skills-title">
       <div class="chapter-inner">
         <div class="section-heading section-heading--row">
-          <div><p class="chapter-kicker">CH.03 <span>THE CREATOR’S WORKBENCH</span></p><p class="eyebrow">TOOLS OF THE TRADE</p>
-            <h2 id="skills-title">Made of systems,<br><span>held together with curiosity.</span></h2></div>
-          <p class="section-intro">A few of the tools and disciplines I use to turn a rough idea into a playable thing.</p>
+          <div>
+            <p class="chapter-kicker">CH.03 <span>TOOLS</span></p><p class="eyebrow">CURRENT TOOLSET</p>
+            <h2 id="skills-title">What I use<br><span>to build games.</span></h2></div>
+          <p class="section-intro">Unity and C# are my main tools. Switch to blueprint view to inspect the diagrams.</p>
         </div>
         <div class="toolbench" id="toolbench">
           <div class="skills-grid">
-            <article class="skill-card skill-card--unity"><span class="skill-index">01 / ENGINE</span><div class="tool-art tool-art--cube" aria-hidden="true"><span></span><span></span><span></span></div><h3>Unity</h3><p>Prototyping and building interactive 3D game experiences.</p><span class="skill-level">DAILY DRIVER</span></article>
-            <article class="skill-card skill-card--code"><span class="skill-index">02 / LANGUAGE</span><div class="tool-art tool-art--code" aria-hidden="true"><span>{</span><span>C#</span><span>}</span></div><h3>C#</h3><p>Gameplay systems, state machines, UI, and enemy behavior.</p><span class="skill-level">GAMEPLAY CODE</span></article>
-            <article class="skill-card skill-card--blender"><span class="skill-index">03 / 3D</span><div class="tool-art tool-art--orb" aria-hidden="true"><span></span><span></span></div><h3>Blender</h3><p>A tool in my 3D workflow for making game ideas tangible.</p><span class="skill-level">3D TOOLKIT</span></article>
-            <article class="skill-card skill-card--shader"><span class="skill-index">04 / IN PROGRESS</span><div class="tool-art tool-art--nodes" aria-hidden="true"><i></i><i></i><i></i><span></span></div><h3>VFX Graph</h3><p>Currently learning Unity’s visual effects toolkit.</p><span class="skill-level">STILL LEARNING</span></article>
+            <article class="skill-card skill-card--unity"><span class="skill-index">ENGINE</span><span class="telemetry">MESH: WIREFRAME</span><div class="tool-art tool-art--cube" aria-hidden="true"><span></span><span></span><span></span></div><h3>Unity</h3><p>3D game development and gameplay prototyping.</p><span class="skill-level">UNITY 3D</span></article>
+            <article class="skill-card skill-card--code"><span class="skill-index">LANGUAGE</span><span class="telemetry">NODE: INSPECT</span><div class="tool-art tool-art--code" aria-hidden="true"><span>{</span><span>C#</span><span>}</span></div><h3>C#</h3><p>Gameplay systems, state machines, UI, and enemy behavior.</p><span class="skill-level">GAMEPLAY CODE</span></article>
+            <article class="skill-card skill-card--blender"><span class="skill-index">3D TOOL</span><span class="telemetry">GRID: 1 UNIT</span><div class="tool-art tool-art--orb" aria-hidden="true"><span></span><span></span></div><h3>Blender</h3><p>3D modeling and asset work for game projects.</p><span class="skill-level">BLENDER</span></article>
+            <article class="skill-card skill-card--shader"><span class="skill-index">LEARNING</span><span class="telemetry">GRAPH: NODES</span><div class="tool-art tool-art--nodes" aria-hidden="true"><i></i><i></i><i></i><span></span></div><h3>VFX Graph</h3><p>Currently learning Unity’s visual effects toolkit.</p><span class="skill-level">IN PROGRESS</span></article>
           </div>
-          <button class="wireframe-switch" id="wireframe-toggle" type="button" aria-pressed="false"><span class="switch-track"><span></span></span><span>Toggle blueprint view</span></button>
+          <button class="wireframe-switch" id="wireframe-toggle" type="button" aria-pressed="false"><span class="switch-track"><span></span></span><span>Blueprint view</span></button>
         </div>
-        <p class="workbench-footnote">ALSO IN THE TOOLBOX: GIT · GITHUB · VISUAL STUDIO</p>
+        <p class="workbench-footnote">ALSO USED: GIT · GITHUB · VISUAL STUDIO</p>
       </div>
     </section>
 
     <section class="chapter chapter--select" id="chapter-4" data-chapter="4" aria-labelledby="loadout-title">
       <div class="chapter-inner loadout-layout">
         <div class="section-heading">
-          <p class="chapter-kicker">CH.04 <span>THE PLAYER PROFILE</span></p>
-          <p class="eyebrow">A LITTLE MORE HUMAN</p>
-          <h2 id="loadout-title">Curiosity is<br><span>part of the loadout.</span></h2>
-          <p class="section-intro">I like making games—and I like taking them apart to learn how they work.</p>
-          <div class="loadout-tabs" role="tablist" aria-label="Player profile">
+          <p class="chapter-kicker">CH.04 <span>WHAT I PLAY &amp; LIKE</span></p>
+          <p class="eyebrow">OUTSIDE THE EDITOR</p>
+          <h2 id="loadout-title">Games, anime<br><span>and good food.</span></h2>
+          <p class="section-intro">A few things I enjoy, and what I tend to notice when I play.</p>
+          <div class="loadout-tabs" role="tablist" aria-label="Favorites and tools">
             <button type="button" id="tab-build" role="tab" aria-selected="true" aria-controls="panel-build" tabindex="0">BUILD</button>
             <button type="button" id="tab-play" role="tab" aria-selected="false" aria-controls="panel-play" tabindex="-1">PLAY</button>
-            <button type="button" id="tab-study" role="tab" aria-selected="false" aria-controls="panel-study" tabindex="-1">STUDY</button>
-          </div>
-          <div class="loadout-panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build">
-            <span class="panel-label">MY BUILD</span><p>I’m a Unity and C# developer interested in gameplay programming, UI, physics, animation, and state machines.</p>
-          </div>
-          <div class="loadout-panel" id="panel-play" role="tabpanel" aria-labelledby="tab-play" hidden>
-            <span class="panel-label">WHEN I’M OFFLINE</span><p>I enjoy discovering games and exploring the design choices behind their worlds and mechanics.</p>
-          </div>
-          <div class="loadout-panel" id="panel-study" role="tabpanel" aria-labelledby="tab-study" hidden>
-            <span class="panel-label">CURRENT CURIOSITY</span><p>Enemy AI, level design, and Unity VFX Graph are all things I’m actively learning more about.</p>
+            <button type="button" id="tab-off-duty" role="tab" aria-selected="false" aria-controls="panel-off-duty" tabindex="-1">OFF-DUTY</button>
           </div>
         </div>
-        <div class="select-art" aria-hidden="true">
-          <div class="comic-panel comic-panel--top"><span>PLAYER 01</span><strong>CREATIVE<br>PROBLEM<br>SOLVER</strong><i>★</i></div>
-          <div class="comic-panel comic-panel--bottom"><span>PASSIVE SKILL</span><strong>“JUST ONE<br>MORE TEST”</strong><div class="stat-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
-          <span class="halftone halftone--one"></span><span class="halftone halftone--two"></span>
+        <div class="loadout-display">
+          <section class="loadout-panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build">
+            <span class="panel-label">TOOLS I USE</span>
+            <div class="favorite-grid favorite-grid--tools">
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 55 19v26L32 58 9 45V19L32 6Z"/><path d="m9 19 23 14 23-14M32 33v25M20 13l23 14M44 13 21 27"/></svg><span>ENGINE</span><strong>Unity</strong><small>3D · gameplay</small></article>
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 13H14v38h10M40 13h10v38H40M36 21 27 32l9 11"/></svg><span>LANGUAGE</span><strong>C#</strong><small>AI · systems · UI</small></article>
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><ellipse cx="32" cy="32" rx="9" ry="20"/><path d="M13 25h38M13 39h38"/></svg><span>3D</span><strong>Blender</strong><small>modeling · assets</small></article>
+            </div>
+          </section>
+          <section class="loadout-panel" id="panel-play" role="tabpanel" aria-labelledby="tab-play" hidden>
+            <span class="panel-label">WHAT I LOOK FOR IN GAMES</span>
+            <div class="favorite-grid favorite-grid--play">
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m9 48 15-17 10 8 20-25"/><path d="M40 14h14v14"/></svg><span>LEVEL DESIGN</span><strong>How a space guides play</strong><small>Routes · pacing · readability</small></article>
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 46V18h40v28H12ZM20 26h8m-4-4v8m16 0h.1m8 6h.1M19 54h26"/></svg><span>GAMEPLAY SYSTEMS</span><strong>How mechanics connect</strong><small>Feedback · timing · response</small></article>
+              <article class="favorite-card"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="21"/><path d="M20 34c5-14 19-14 24 0M23 42c5 5 13 5 18 0"/></svg><span>ENEMY AI</span><strong>How enemies react</strong><small>Patterns · state · challenge</small></article>
+            </div>
+          </section>
+          <section class="loadout-panel" id="panel-off-duty" role="tabpanel" aria-labelledby="tab-off-duty" hidden>
+            <span class="panel-label">ANIME &amp; FOOD</span>
+            <div class="favorite-grid favorite-grid--off-duty">
+              <article class="favorite-card favorite-card--anime"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m16 27 4-17 12 12 12-12 4 17"/><path d="M14 30c0-9 36-9 36 0v8c0 11-8 17-18 17s-18-6-18-17v-8Z"/><path d="M23 38h.1m18 0h.1m-15 7c4 3 8 3 12 0"/></svg><span>COZY SLICE-OF-LIFE</span><strong>Senko-san</strong><small>Anime · foxes · cozy evenings</small></article>
+              <article class="favorite-card favorite-card--food"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 44 43 11l10 10-33 33-10-10Z"/><path d="m17 37 10 10m-3-17 10 10m-3-17 10 10"/><path d="M43 11c5-5 12-5 14-3s2 9-4 13"/></svg><span>TAKEOUT</span><strong>Sushi &amp; kebab</strong><small>Two good dinner options</small></article>
+            </div>
+          </section>
         </div>
       </div>
     </section>
 
     <section class="chapter chapter--rooftop" id="chapter-5" data-chapter="5" aria-labelledby="contact-title">
+      <div class="sky-stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="cityline" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
       <div class="chapter-inner rooftop-layout">
         <div class="section-heading">
-          <p class="chapter-kicker">CH.05 <span>THE LAST SAVE POINT</span></p>
-          <p class="eyebrow">TRANSMISSION OPEN</p>
-          <h2 id="contact-title">Got a good feeling<br><span>about this?</span></h2>
-          <p class="section-intro">Always happy to talk games, game jams, or opportunities to make something great together.</p>
+          <p class="chapter-kicker">CH.05 <span>CONTACT</span></p>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2 id="contact-title">Want to talk<br><span>about a project?</span></h2>
+          <p class="section-intro">Email me about game development, game jams, or studio opportunities.</p>
         </div>
         <div class="contact-terminal">
           <div class="terminal-top"><span>OUTGOING MESSAGE</span><span class="terminal-light"><i></i> READY</span></div>
@@ -185,7 +216,7 @@
           <a href="https://zenuga.itch.io/" target="_blank" rel="noopener noreferrer"><span>ITCH.IO</span><strong>zenuga.itch.io</strong><b aria-hidden="true">↗</b></a>
           <a href="https://linkedin.com/in/dario-cloin-34315142b" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>dario-cloin-34315142b</strong><b aria-hidden="true">↗</b></a>
         </div>
-        <p class="end-card">TO BE CONTINUED... <span>© DARIO · MADE WITH CURIOSITY</span></p>
+        <p class="end-card"><span>© DARIO · UNITY / C#</span></p>
       </div>
     </section>
   </main>
@@ -194,11 +225,11 @@
     <span class="hud-label">CHAPTER</span>
     <div class="gear-dial" aria-hidden="true"><span class="gear-core">Z</span></div>
     <nav class="chapter-indicators" aria-label="Jump to chapter">
-      <button type="button" data-go-chapter="1" aria-label="Go to chapter 1: The Warm-up" aria-current="true">01</button>
-      <button type="button" data-go-chapter="2" aria-label="Go to chapter 2: The Midnight Menu">02</button>
-      <button type="button" data-go-chapter="3" aria-label="Go to chapter 3: The Creator’s Workbench">03</button>
-      <button type="button" data-go-chapter="4" aria-label="Go to chapter 4: The Player Profile">04</button>
-      <button type="button" data-go-chapter="5" aria-label="Go to chapter 5: The Last Save Point">05</button>
+      <button type="button" data-go-chapter="1" aria-label="Go to chapter 1: At home" aria-current="true">01</button>
+      <button type="button" data-go-chapter="2" aria-label="Go to chapter 2: Projects">02</button>
+      <button type="button" data-go-chapter="3" aria-label="Go to chapter 3: Tools">03</button>
+      <button type="button" data-go-chapter="4" aria-label="Go to chapter 4: Favorites">04</button>
+      <button type="button" data-go-chapter="5" aria-label="Go to chapter 5: Contact">05</button>
     </nav>
     <span class="hud-readout" id="chapter-readout" aria-live="polite">CH.01 / 05</span>
   </aside>
@@ -211,6 +242,45 @@
     const projectPreviewButton = document.getElementById("project-preview-button");
     const projectPreviewDialog = document.getElementById("project-preview-dialog");
     const projectDialogCloseButton = document.getElementById("project-dialog-close");
+    const projectOptions = Array.from(document.querySelectorAll("[data-project]"));
+    const projectPreviewScreen = document.getElementById("project-preview-screen");
+    const menuPreviewImage = document.getElementById("menu-preview-image");
+    const menuProjectType = document.getElementById("menu-project-type");
+    const menuProjectTitle = document.getElementById("menu-project-title");
+    const menuProjectDescription = document.getElementById("menu-project-description");
+    const menuProjectTags = document.getElementById("menu-project-tags");
+    const menuProjectLink = document.getElementById("menu-project-link");
+    const projectDebugDetails = document.getElementById("project-debug-details");
+    const projects = {
+      dungeons: {
+        scene: "dungeons",
+        type: "FEATURED PROJECT",
+        title: "Dungeons and Gungeons",
+        description: "A multiplayer dungeon roguelike with a procedurally generated mine. I worked on mine generation, multiplayer, enemy AI, UI, and particle systems.",
+        status: "PLAYABLE BUILD",
+        imageAlt: "Dungeons and Gungeons title screen",
+        tags: ["PROCEDURAL LEVELS", "MULTIPLAYER", "ENEMY AI"],
+        href: "project-1.html"
+      },
+      weather: {
+        scene: "weather",
+        type: "IDEA SLOT · NO BUILD YET",
+        title: "VR weather study",
+        description: "A slot for a possible VR weather prototype. There’s no build or demo to show yet.",
+        status: "IDEA ONLY · NO BUILD",
+        imageAlt: "",
+        tags: ["VR", "WEATHER", "IDEA ONLY"]
+      },
+      shaders: {
+        scene: "shaders",
+        type: "IDEA SLOT · NO BUILD YET",
+        title: "Shader experiments",
+        description: "A possible space for shader experiments or a small desktop tool. No project details or demo yet.",
+        status: "IDEA ONLY · NO BUILD",
+        imageAlt: "",
+        tags: ["SHADERS", "DESKTOP TOOL", "IDEA ONLY"]
+      }
+    };
 
     function setActiveChapter(number) {
       document.body.dataset.activeChapter = number;
@@ -245,6 +315,49 @@
       button.addEventListener("click", () => {
         const chapter = document.getElementById(`chapter-${button.dataset.goChapter}`);
         chapter.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth" });
+      });
+    });
+
+    // Let arrow keys advance chapters without hijacking controls or open dialogs.
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      if (projectPreviewDialog.open) return;
+      if (event.target.closest && event.target.closest("a, button, input, select, textarea, summary, [role='tab'], [contenteditable='true']")) return;
+
+      const currentChapter = Number(document.body.dataset.activeChapter);
+      const direction = event.key === "ArrowDown" ? 1 : -1;
+      const nextChapter = Math.max(1, Math.min(5, currentChapter + direction));
+      if (nextChapter === currentChapter) return;
+
+      event.preventDefault();
+      document.getElementById(`chapter-${nextChapter}`).scrollIntoView({
+        behavior: reducedMotion.matches ? "auto" : "smooth"
+      });
+    });
+
+    // Switch the menu artwork and project details together; idea slots stay explicit.
+    projectOptions.forEach((option) => {
+      option.addEventListener("click", () => {
+        const project = projects[option.dataset.project];
+        projectOptions.forEach((item) => {
+          item.setAttribute("aria-pressed", String(item === option));
+        });
+        projectPreviewScreen.dataset.scene = project.scene;
+        menuPreviewImage.alt = project.imageAlt;
+        menuProjectType.textContent = project.type;
+        menuProjectTitle.textContent = project.title;
+        menuProjectDescription.textContent = project.description;
+        document.getElementById("menu-preview-status").textContent = project.status;
+        menuProjectTags.replaceChildren(...project.tags.map((tag) => {
+          const tagElement = document.createElement("span");
+          tagElement.textContent = tag;
+          return tagElement;
+        }));
+        menuProjectLink.hidden = !project.href;
+        if (project.href) menuProjectLink.href = project.href;
+        projectPreviewButton.disabled = !project.href;
+        projectDebugDetails.hidden = !project.href;
+        projectDebugDetails.open = false;
       });
     });
 

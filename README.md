@@ -4,7 +4,7 @@ A lightweight, framework-free portfolio built with semantic HTML, CSS, inline SV
 
 ## Pages
 
-- `index.html` is the five-chapter, scroll-snapping portfolio. Its side dial tracks the active chapter; the project preview, workbench toggle, and profile tabs are interactive.
+- `index.html` is the five-chapter, scroll-snapping portfolio. Its side dial tracks the active chapter; the project menu, project preview, workbench toggle, and favorites tabs are interactive.
 - `portfolio.html` is the project archive.
 - `project-1.html` is the detailed Dungeons and Gungeons case study.
 - `contact.html` collects email and social links.
