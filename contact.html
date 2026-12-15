@@ -3,47 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Dario about game development, game jams, or studio opportunities.">
   <title>Contact | Dario</title>
-  <!-- CHANGED: Linked external style.css stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <header>
-    <!-- CHANGED: Removed "Dario" text and added logo placeholder -->
-    <a href="index.html" class="logo" title="Home">
-      <!-- <img src="logo.png" alt="Logo" /> -->
-      <div class="logo-icon-fallback">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="6" width="20" height="12" rx="2"/>
-          <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/>
-        </svg>
-      </div>
-    </a>
-
-    <nav>
+<body class="page-body" data-active-chapter="5">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zenuga — home"><span class="brand-mark" aria-hidden="true">Z</span><span class="brand-copy"><strong>ZENUGA</strong><small>INDIE GAME DEV</small></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="portfolio.html">Portfolio</a>
-      <!-- CHANGED: Applied active-contact CSS class -->
-      <a href="contact.html" class="active-contact">Contact</a>
+      <a href="portfolio.html">Projects</a>
+      <a class="is-current" href="contact.html" aria-current="page">Contact</a>
     </nav>
   </header>
-
-  <div class="container">
-    <h1 style="color: #fff; margin-bottom: 25px;">Connect with Me</h1>
-
-    <div class="card">
-      <h2>Contact Details</h2>
-      <p>I'm always open to talking about game design, upcoming game jams, or potential studio opportunities.</p>
-      
-      <ul class="contact-list">
-        <li><strong>Email:</strong> <a href="mailto:dariocloin@gmail.com">dariocloin@gmail.com</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/dario-cloin-34315142b" target="_blank">dario-cloin-34315142b</a></li>
-        <li><strong>GitHub:</strong> <a href="https://github.com/zenuga" target="_blank">github.com/zenuga</a></li>
-        <li><strong>Itch.io:</strong> <a href="https://zenuga.itch.io/" target="_blank">zenuga.itch.io</a></li>
-      </ul>
+  <main class="page-shell contact-page-layout" id="main-content">
+    <div class="page-heading">
+      <p class="eyebrow">CH.05 · THE LAST SAVE POINT</p>
+      <h1>Let’s make<br><span>something great.</span></h1>
+      <p>I’m always open to talking about game design, upcoming game jams, or potential studio opportunities.</p>
+      <a class="page-back" href="index.html#chapter-5">← Back to the chapters</a>
     </div>
-  </div>
-
+    <section class="contact-page-card" aria-label="Contact links">
+      <p>OUTGOING MESSAGE · READY</p>
+      <a href="mailto:dariocloin@gmail.com"><span>EMAIL</span><strong>dariocloin@gmail.com</strong><b aria-hidden="true">↗</b></a>
+      <a href="https://linkedin.com/in/dario-cloin-34315142b" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>dario-cloin-34315142b</strong><b aria-hidden="true">↗</b></a>
+      <a href="https://github.com/zenuga" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>github.com/zenuga</strong><b aria-hidden="true">↗</b></a>
+      <a href="https://zenuga.itch.io/" target="_blank" rel="noopener noreferrer"><span>ITCH.IO</span><strong>zenuga.itch.io</strong><b aria-hidden="true">↗</b></a>
+    </section>
+  </main>
 </body>
 </html>
