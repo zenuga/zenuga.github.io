@@ -226,9 +226,16 @@
 
     // Keep the side dial and active chapter in sync with the snapped scene.
     const chapterObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) setActiveChapter(entry.target.dataset.chapter);
-      });
+      const mostVisibleChapter = entries
+        .filter((entry) => entry.isIntersecting)
+        .reduce((mostVisible, entry) =>
+          !mostVisible || entry.intersectionRatio > mostVisible.intersectionRatio
+            ? entry
+            : mostVisible
+        , null);
+      if (mostVisibleChapter) {
+        setActiveChapter(mostVisibleChapter.target.dataset.chapter);
+      }
     }, { root: document.getElementById("chapters"), threshold: 0.6 });
 
     chapterSections.forEach((chapter) => chapterObserver.observe(chapter));
